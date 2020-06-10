@@ -1,6 +1,52 @@
+## Comments
+```
+# Single line comment
+
+##
+Multi-line
+Comments
+##
+```
+
+## Functions and Variables
+Functions execute a block of code when called.
+The last value in the function body becomes its return value.
+
+```cs
+func add(num1, num2) {
+  num1 + num2
+}
+sum = add(5, 3) # sum equals 8
+```
+
+## Statements
+Concoct provides the standard set of statements
+```cs
+myVar = true
+
+if myVar {
+  executeFunc()
+}
+
+while myVar {
+  executeFunc()
+}
+
+do {
+  executeFunc()
+} while myVar
+
+num = 2
+switch myVar {
+  case 1:
+    executeFunc1()
+  case 2:
+    executeFunc2()
+}
+```
 ## Classes and Namespaces
 Classes are for object-oriented designs, and they can optionally be grouped in namespaces.
-```
+```cs
 namespace RPG {
   class Entity {
     func new(name) {
