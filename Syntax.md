@@ -18,7 +18,10 @@ func add(num1, num2) {
 }
 sum = add(5, 3) # sum equals 8
 ```
-
+Parentheses are optional in most cases, so the following would work as well:
+```cs
+sum = add 5, 3
+```
 ## Statements
 Concoct provides the standard set of statements
 ```cs
@@ -37,9 +40,10 @@ do {
 } while myVar
 
 num = 2
-switch myVar {
+switch num {
   case 1:
     executeFunc1()
+    # break statements are implicit
   case 2:
     executeFunc2()
 }
@@ -64,7 +68,7 @@ namespace RPG {
     }
   }
 }
-player = new Player()
+player = new RPG.Player()
 player.take_damage(13)
 
 ```
