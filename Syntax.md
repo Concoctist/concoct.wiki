@@ -48,6 +48,22 @@ switch num {
     executeFunc2()
 }
 ```
+## Arrays and For Loop
+```cs
+myArray = [5, "string", 'a', false]
+
+# Ether this syntax or possibly a "contains" method for checking array members
+if("string" in myArray) {
+  print "Array contains string"
+}
+for element in array {
+  print element
+}
+
+for num in range(5) {
+  print num
+}
+```
 ## Classes and Namespaces
 Classes are for object-oriented designs, and they can optionally be grouped in namespaces.
 ```cs
