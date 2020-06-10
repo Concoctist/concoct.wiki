@@ -1,5 +1,3 @@
-# Concoct Syntax
-
 ## Classes and Namespaces
 Classes are for object-oriented designs, and they can optionally be grouped in namespaces.
 ```
