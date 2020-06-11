@@ -18,6 +18,7 @@
 | LOE    | Loop equal              |
 | LOP    | Loop                    |
 | LOZ    | Loop zero               |
+| MOD    | Modulus                 |
 | MOV    | Move data               |
 | MUL    | Multiply                |
 | NOP    | No operation            |
