@@ -5,3 +5,4 @@ Anything is subject to change.
 * [[Keywords|Keywords]]
 * [[Operators|Operators]]
 * [[Syntax|Syntax]]
+* [[Instructions|Instructions]]
