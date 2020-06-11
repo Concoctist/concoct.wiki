@@ -46,7 +46,6 @@ switch num {
     # break statements are implicit
   if 2:
     executeFunc2()
-    break
   else:
     executeFunc3()
 }
