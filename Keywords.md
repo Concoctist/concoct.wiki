@@ -1,10 +1,10 @@
 | Keyword   | Description                                       |
 |-----------|---------------------------------------------------|
 | break     | leaves loop or switch                             |
-| case      | reserved                                          |
+| case      | reserved (if used within switch)                  |
 | class     | create a class                                    |
 | continue  | resumes loop iteration                            |
-| default   | reserved                                          |
+| default   | reserved (else used within switch)                |
 | do        | block performed at least once prior to while loop |
 | else      | otherwise                                         |
 | enum      | enumeration                                       |
@@ -16,6 +16,7 @@
 | namespace | container                                         |
 | null      | non-existent value                                |
 | return    | return from a function with optional value        |
+| super     | reserved (call parent constructor)                |
 | switch    | switch statement                                  |
 | true      | bool value                                        |
 | use       | import/include code                               |
