@@ -41,11 +41,14 @@ do {
 
 num = 2
 switch num {
-  case 1:
+  if 1:
     executeFunc1()
     # break statements are implicit
-  case 2:
+  if 2:
     executeFunc2()
+    break
+  else:
+    executeFunc3()
 }
 ```
 ## Arrays and For Loop
