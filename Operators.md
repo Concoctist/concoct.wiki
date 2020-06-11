@@ -5,6 +5,7 @@
 | /        | binary | mathematical | divide                | `2 / 1`                     |
 | *        | binary | mathematical | multiply              | `1 * 2`                     |
 | %        | binary | mathematical | modulus               | `3 % 2`                     |
+| **       | binary | mathematical | exponent              | `2**2`                      |
 | ++       | unary  | mathematical | increment             | `amount++`                  |
 | --       | unary  | mathematical | decrement             | `amount--`                  |
 | !        | unary  | logical      | not                   | `!alive`                    |
@@ -27,4 +28,5 @@
 | /=       | binary | assignment   | divide and assign     | `x /= 1`                    |
 | *=       | binary | assignment   | multiply and assign   | `x *= 1`                    |
 | %=       | binary | assignment   | modulus and assign    | `x %= 1`                    |
+| **=      | binary | assignment   | exponent and assign   | `2 **= 2`                   |
 | .        | binary | N/A          | dot/member access     | `player.name`               |
