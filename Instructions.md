@@ -2,18 +2,19 @@
 |--------|-------------------------|
 | ADD    | Add                     |
 | AND    | Logical and             |
-| CALL   | Call function           |
+| CAL    | Call function           |
 | CMP    | Compare                 |
 | DEC    | Decrement               |
 | DIV    | Divide                  |
-| ENT    | Entry point
+| ENT    | Entry point             |
 | EXT    | Exit                    |
+| FLS    | False                   |
 | HLT    | Halt                    |
 | INC    | Increment               |
 | JMC    | Jump conditional        |
 | JMP    | Jump (goto)             |
 | JMZ    | Jump zero               |
-| LNE    | Loop not equal
+| LNE    | Loop not equal          |
 | LNZ    | Loop not zero           |
 | LOE    | Loop equal              |
 | LOP    | Loop                    |
@@ -23,6 +24,7 @@
 | MUL    | Multiply                |
 | NOP    | No operation            |
 | NOT    | Logical not             |
+| NUL    | Null                    |
 | OR     | Logical or              |
 | POP    | Pop top item from stack |
 | POW    | Exponent                |
@@ -33,5 +35,6 @@
 | STR    | Store                   |
 | SUB    | Subtract                |
 | SYS    | System                  |
+| TRU    | True                    |
 | TST    | Test                    |
 | XOR    | Exclusive or            |
