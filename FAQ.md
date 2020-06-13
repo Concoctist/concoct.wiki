@@ -62,4 +62,4 @@
    [Breaking for lunch! Saving and will answer later...]
 
 7. **Is Concoct licensed?**<br>
-   Concoct is licensed under the terms of the LGPL (Lesser General Public License).
+   Concoct is licensed under the terms of the 2-clause BSD License. This allows users to essentially do what they want with Concoct (in binary and source forms) so long as the copyright information is retained.
