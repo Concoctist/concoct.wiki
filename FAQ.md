@@ -58,8 +58,48 @@
    factorial 10 -- yields 3628800
    ```
 
-6. **Why make another programming language?**<br>
-   [Breaking for lunch! Saving and will answer later...]
+6. **What is meant by _dynamically typed_ and _interpreted_?**<br>
+   _Dynamic typing_ occurs when the data types within a program are determined at runtime (a feature common in other interpreted languages like Python and Ruby). When the interpreter (Concoct in this case) encounters an assignment operation, it establishes the variable's data type based on the right-hand side of the statement. This is in contrast to _static typing_ which typically occurs during compilation. In a statically-typed language like C, the compiler must be informed of the data type at compile time. Here are examples of both scenarios:
 
-7. **Is Concoct licensed?**<br>
-   Concoct is licensed under the terms of the 2-clause BSD License. This allows users to essentially do what they want with Concoct (in binary and source forms) so long as the copyright information is retained.
+   ### Static Typing
+   ```c
+   /* Note the requirement of the data type to the left of the variable name */
+   int a = 3;              // integer
+   float b = 3.0;          // decimal
+   char* c = "Greetings!"; // string
+   ```
+
+   ### Dynamic Typing
+   ```ruby
+   # Note the lack of an explicit data type for each variable
+   a = 3            # Integer
+   b = 3.0          # Float
+   c = "Greetings!" # String
+   ```
+
+7. **Is Concoct strongly or weakly typed?**<br>
+   🚧 To be determined... In a strongly-typed language like Ruby, you would not be able to perform the following operation:
+   ```ruby
+   irb(main):001:0> 3 * '5'
+   Traceback (most recent call last):
+           3: from /usr/bin/irb:11:in `<main>'
+           2: from (irb):1
+           1: from (irb):1:in `*'
+   TypeError (String can't be coerced into Integer)
+   ```
+   However, in a weakly-typed language such as JavaScript, the following expression is perfectly legal:
+   ```js
+   3 * '5'; // yields 15
+   ```
+
+8. **Why is Concoct considered a general-purpose language?**<br>
+   The language is designed to be used for any purpose. Concoct is not limited to a specific scope as with a domain-specific language (DSL) like AWK, HTML, SQL, or XML. The plan is to have a sufficient standard library after the interpreter is functional.
+
+9. **Who is behind Concoct?**<br>
+   Concoct was created by [BlakeTheBlock](https://github.com/bamalot) and [Lloyd Dilley](https://github.com/ldilley) in the summer of 2020 after a conversation in [Discord](https://discord.concoct.dev/).
+
+10. **Why make another programming language?**<br>
+   This project is mainly driven by the desire to learn. The creators of Concoct also wanted to design a language that they would enjoy using. The goal is to create a straightforward and succinct language with a relatively small number of keywords (and no surprises).
+
+11. **Is Concoct licensed?**<br>
+   Concoct is licensed under the terms of the [2-clause BSD License](https://github.com/ConcoctLang/concoct/blob/master/LICENSE.txt). This allows for the modification and/or redistribution of Concoct in binary and source forms so long as the copyright information is retained. This also permits Concoct to be used in proprietary programs.
