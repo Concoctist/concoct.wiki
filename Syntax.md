@@ -53,16 +53,15 @@ switch num {
 myArray = [5, "string", 'a', false]
 
 # Either this syntax or possibly a "contains" method for checking array members
-if("string" in myArray) {
+if("string" in myArray)
   print "Array contains string"
-}
-for element in array {
-  print element
-}
 
-for num in range(5) {
+for element in array
+  print element
+
+
+for num in range(5)
   print num
-}
 ```
 ## Classes and Namespaces
 Classes are for object-oriented designs, and they can optionally be grouped in namespaces.
