@@ -27,17 +27,15 @@ Concoct provides the standard set of statements
 ```cs
 myVar = true
 
-if myVar {
+if myVar
   executeFunc()
-}
 
-while myVar {
+while myVar
   executeFunc()
-}
 
-do {
+do
   executeFunc()
-} while myVar
+while myVar
 
 num = 2
 switch num {
