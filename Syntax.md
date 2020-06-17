@@ -54,7 +54,7 @@ switch num {
 ```cs
 myArray = [5, "string", 'a', false]
 
-# Ether this syntax or possibly a "contains" method for checking array members
+# Either this syntax or possibly a "contains" method for checking array members
 if("string" in myArray) {
   print "Array contains string"
 }
