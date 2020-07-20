@@ -4,7 +4,7 @@
 | -        | binary | mathematical | subtract              | `2 - 1`                     |
 | /        | binary | mathematical | divide                | `2 / 1`                     |
 | *        | binary | mathematical | multiply              | `1 * 2`                     |
-| %        | binary | mathematical | modulus               | `3 % 2`                     |
+| %        | binary | mathematical | modulo                | `3 % 2`                     |
 | **       | binary | mathematical | exponent              | `2**2`                      |
 | ++       | unary  | mathematical | increment             | `amount++`                  |
 | --       | unary  | mathematical | decrement             | `amount--`                  |
