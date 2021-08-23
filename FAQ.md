@@ -105,4 +105,4 @@
    Concoct is licensed under the terms of the [2-clause BSD License](https://github.com/ConcoctLang/concoct/blob/master/LICENSE.txt). This allows for the modification and/or redistribution of Concoct in binary and source forms so long as the copyright information is retained. This also permits Concoct to be used in proprietary programs.
 
 12. **Is Concoct's VM register or stack based?**<br>
-   🚧 To be determined... Register-based VMs seem more performant in some situations.
+   Concoct uses a stack-based VM.
