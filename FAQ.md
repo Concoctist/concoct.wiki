@@ -78,7 +78,7 @@
    ```
 
 7. **Is Concoct strongly or weakly typed?**<br>
-   🚧 To be determined... In a strongly-typed language like Ruby, you would not be able to perform the following operation:
+   Concoct is strongly typed. In a strongly-typed language like Ruby, you would not be able to perform the following operation:
    ```ruby
    irb(main):001:0> 3 * '5'
    Traceback (most recent call last):
