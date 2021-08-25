@@ -42,8 +42,10 @@
 | POW    | Exponent                     | `**`     |
 | PSH    | Push item onto stack         |          |
 | RET    | Return to caller             |          |
+| SEQ    | String length equal to       | `$=`     |
 | SHL    | Bit shift left               | `<<`     |
 | SHR    | Bit shift right              | `>>`     |
+| SNE    | String length not equal to   | `$!`     |
 | STR    | Store                        |          |
 | SUB    | Subtract                     | `-`      |
 | SYS    | System                       |          |
