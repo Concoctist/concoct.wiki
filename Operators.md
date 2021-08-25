@@ -13,6 +13,8 @@
 | \|\|     | binary | logical      | or                    | `ammo.full \|\| clip.full`  |
 | ==       | binary | relational   | equal                 | `count == 1`                |
 | !=       | binary | relational   | not equal             | `name != "Joe"`             |
+| $=       | binary | relational   | string equal          | `"foo" $= "bar"`            |
+| $!       | binary | relational   | string not equal      | `"foo" $! "bar"`            |
 | <        | binary | relational   | less than             | `level < 10`                |
 | >        | binary | relational   | greater than          | `skill > 0`                 |
 | <=       | binary | relational   | less than or equal    | `score <= 999`              |
