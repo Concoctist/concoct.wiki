@@ -30,6 +30,6 @@
 | -=       | binary | assignment   | subtract and assign        | `x -= 1`                    |
 | /=       | binary | assignment   | divide and assign          | `x /= 1`                    |
 | *=       | binary | assignment   | multiply and assign        | `x *= 1`                    |
-| %=       | binary | assignment   | modulus and assign         | `x %= 1`                    |
-| **=      | binary | assignment   | exponent and assign        | `2 **= 2`                   |
+| %=       | binary | assignment   | modulo and assign          | `x %= 1`                    |
+| **=      | binary | assignment   | exponentiate and assign    | `2 **= 2`                   |
 | .        | binary | N/A          | dot/member access          | `player.name`               |
