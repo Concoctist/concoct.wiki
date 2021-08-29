@@ -1,3 +1,5 @@
+Concoct's virtual machine (VM) contains 20 registers. 16 of these, R0-R15, are general-purpose registers. The remaining 4 registers are specialized and cannot be written to directly.
+
 | Register | Purpose             |                       
 |----------|---------------------|
 | R0       | General             |
