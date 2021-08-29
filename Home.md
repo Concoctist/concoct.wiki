@@ -8,4 +8,5 @@ Anything is subject to change.
 * [[Keywords|Keywords]]
 * [[Operators|Operators]]
 * [[Syntax|Syntax]]
+* [[Registers|Registers]]
 * [[Instructions|Instructions]]
