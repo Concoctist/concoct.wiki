@@ -52,4 +52,5 @@
 | SYS    | System                              |          |
 | TRU    | True                                |          |
 | TST    | Test                                |          |
+| XCG    | Exchange/swap                       |          |
 | XOR    | Exclusive or                        | `^`      |
