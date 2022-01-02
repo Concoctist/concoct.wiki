@@ -6,6 +6,8 @@
 | BNT    | Bitwise not/one's complement        | `~`      |
 | BOR    | Bitwise or                          | `\|`     |
 | CAL    | Call function                       |          |
+| CLR    | Clear registers                     |          |
+| CLS    | Clear stack                         |          |
 | CMP    | Compare                             |          |
 | DEC    | Decrement                           | `--`     |
 | DIV    | Divide                              | `/`      |
