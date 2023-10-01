@@ -15,7 +15,6 @@
 | ENT    | Entry point                         |          |
 | EQL    | Equal to                            | `==`     |
 | EXT    | Exit                                |          |
-| FLS    | False                               |          |
 | GT     | Greater than                        | `>`      |
 | GTE    | Greater than or equal to            | `>=`     |
 | HLT    | Halt                                |          |
@@ -52,7 +51,6 @@
 | STR    | Store data to memory from register  |          |
 | SUB    | Subtract                            | `-`      |
 | SYS    | System                              |          |
-| TRU    | True                                |          |
 | TST    | Test                                |          |
 | XCG    | Exchange/swap                       |          |
 | XOR    | Exclusive or                        | `^`      |
